@@ -1,0 +1,14 @@
+[
+    {
+        "key": "alt+d",
+        "command": "deleteWordRight"
+    },
+    {
+        "key": "alt+f",
+        "command": "cursorWordRight"
+    },
+    {
+        "key": "alt+b",
+        "command": "cursorWordLeft"
+    },
+]
