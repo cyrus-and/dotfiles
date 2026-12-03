@@ -18,7 +18,7 @@ style = 'Regular'
 save_to_clipboard = true
 
 [mouse]
-hide_when_typing = true
+hide_when_typing = false # https://github.com/alacritty/alacritty/issues/6703
 
 [keyboard]
 bindings = [
